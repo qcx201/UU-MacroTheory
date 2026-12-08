@@ -1,2 +1,2 @@
 # UU-MacroTheory
-Macroeconomic Theory homework and summaries at Uppsala University.
+Assignments and course summary for Macroeconomic Theory at Uppsala University.
